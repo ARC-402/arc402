@@ -24,8 +24,8 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.0.0",
-    "pytest-asyncio>=0.21.0",
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0",
 ]
 
 [project.urls]
@@ -34,7 +34,7 @@ Documentation = "https://github.com/ARC-402/arc402/tree/main/docs"
 Repository = "https://github.com/ARC-402/arc402"
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [tool.pytest.ini_options]
