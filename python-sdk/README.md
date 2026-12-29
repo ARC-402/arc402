@@ -39,7 +39,7 @@ Use an isolated virtualenv for local test runs so globally installed `pytest` pl
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -U pip
-python -m pip install -e '.[dev]'
+python -m pip install -e '.[dev]' build -c constraints.txt
 python -m pytest -q
 python -m build
 ```
